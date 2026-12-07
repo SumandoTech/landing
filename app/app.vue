@@ -21,10 +21,10 @@ useHead({
   meta: [
     {
       name: 'description',
-      content: 'Líderes en transformación educativa. Desarrollamos herramientas innovadoras que facilitan el trabajo docente y optimizan los aprendizajes en instituciones educativas de todo Chile.'
+      content: 'Nuestro foco está en los aprendizajes. Desarrollamos herramientas innovadoras que facilitan el trabajo docente y optimizan los aprendizajes en instituciones educativas de todo Chile.'
     },
     { property: 'og:title', content: 'Fundación Sumando - Transformando la Educación' },
-    { property: 'og:description', content: 'Líderes en transformación educativa con más de 15 años de experiencia.' },
+    { property: 'og:description', content: 'Nuestro foco está en los aprendizajes, con más de 15 años de experiencia.' },
     { property: 'og:type', content: 'website' },
   ]
 });

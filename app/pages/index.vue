@@ -24,6 +24,6 @@
 
 <script setup>
 useHead({
-    title: 'Fundación Sumando - Líderes en Transformación Educativa',
+    title: 'Fundación Sumando - Nuestro foco está en los aprendizajes',
 });
 </script>

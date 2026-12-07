@@ -33,7 +33,7 @@
                 <img src="/logo_sumando_1.png" alt="Sumando Fundación Educacional"
                     style="height: 120px; width: auto; margin-bottom: 12px;" />
                 <p style="color: #6b7280; font-size: 36px; font-weight: 500;">
-                    Líderes en transformación educativa
+                    Nuestro foco está en los aprendizajes
                 </p>
             </div>
 

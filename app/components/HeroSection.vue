@@ -19,12 +19,12 @@
                   <div class="inline-block">
                     <span
                       class="px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-md text-sm font-semibold uppercase tracking-wide">
-                      Desde 2010 transformando la educación
+                      Desde 2010 impulsando los aprendizajes
                     </span>
                   </div>
 
                   <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-                    Líderes en Transformación Educativa
+                    Nuestro foco está en los aprendizajes
                   </h1>
 
                   <p class="text-xl text-blue-100 leading-relaxed">
